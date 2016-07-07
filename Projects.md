@@ -25,8 +25,7 @@ All boards in a project can be accessed via:
 
 ```python
 list_of_boards_in_project = project_name.getListofBoardNames()
-'''
-
+```
 
 ### Future Functionality
 - The ability to add a start date to a project

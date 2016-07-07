@@ -5,7 +5,10 @@ CardCeption is a software development tool used by agile teams, and an alternati
 A user story for a target CardCeption user could be:
 
 ```
-As an agile team, we want a single source of truth that encapsulates everything from our strategy (top) to our tasks (the bottom), so that the source of truth is clear.
+As an agile team, 
+we want a single source of truth that encapsulates everything 
+from our strategy (top)to our tasks (the bottom), 
+so that the source of truth is clear.
 ```
 
 ## What are the goals of CardCeption?

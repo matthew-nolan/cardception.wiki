@@ -1,0 +1,1 @@
+A `separator` is a way of demarcating cards on the same list, e.g. "release cutoff," "parking lot," "MVP," "V1," etc. 

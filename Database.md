@@ -163,5 +163,5 @@ db.add(object_name, to_db, to_collection)
 
 To delete objects from a collection:
 ```python
-db.delete(object_name, from_db, from_collection
+db.delete(object_name, from_db, from_collection)
 ```

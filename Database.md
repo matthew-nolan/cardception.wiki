@@ -48,15 +48,24 @@ Therefore, the structure on the CardCeption server is as follows:
     "lists": [
         {
         "_id": "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
-        "name:" "Backlog"
+        "name": "Backlog",
+        "items":
+            [
+                {
+                    "_id": ObjectID("54c1478ec2341ddf130f62b7"),
+                    "name": "Add a list to the DB"
+                },
+                    "_id": ObjectID("54c1478ec2341ddf130f62b7"),
+                    "name": "Edit a list in a DB"
+                }   
+            ]
         },
         {
         "_id": "_id:" ObjectID("54c1478ec2341ddf145f62b7"),
-        "name: "In Progress"
-        },
-        "_id": "_id:" ObjectID("54c1328ec2341ddf145f62b7"),
-        "name: "Done"
-    ],
+        "name": "In Progress",
+        "items": []
+        }
+    ]
 }
 ```
 

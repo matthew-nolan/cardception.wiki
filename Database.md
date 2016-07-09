@@ -15,7 +15,6 @@ Therefore, the structure on the CardCeption server is as follows:
     - Items (Collection) (contains both cards and separators)
 
 ```  
-
 ## Data Structures
 ### Projects
 ```
@@ -146,5 +145,23 @@ Therefore, the structure on the CardCeption server is as follows:
         ]
 }
 
+```
 
+## Current Functionality
+A new database must be created on the CardCeption server for each _new_ organization:
+```python
+from pymongo import MongoClient
+import db
+
+db.createDB(organization_name)
+```
+
+To add objects like projects, boards, lists, or cards to a collection:
+```python
+db.add(object_name, to_db, to_collection)
+```
+
+To delete objects from a collection:
+```python
+db.delete(object_name, from_db, from_collection
 ```

@@ -165,3 +165,7 @@ To delete objects from a collection:
 ```python
 db.delete(object_name, from_db, from_collection)
 ```
+
+## Future Functionality
+- Ability to edit values from documents
+- Bulk actions on collections

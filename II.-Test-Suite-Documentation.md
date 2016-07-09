@@ -93,8 +93,15 @@ Tests are organized by object:
 
 ### Database  
 
+test_suite.**canCreateDB()**
+test_suite.**canAddProjectToDB()**
+test_suite.**canAddBoardToDB()**
+test_suite.**canAddListToDB()**
 test_suite.**canAddCardToDB()**  
-test_suite.**canEditCardData()**  
+test_suite.**canEditCardData()** 
+test_suite.**canDeleteProjectFromDB()**
+test_suite.**canDeleteBoardFromDB()**
+test_suite.**canDeleteCardFromDB()**
 
 ### Organization  
 
@@ -104,7 +111,8 @@ test_suite.**canCreateOrganization()**
 
 test_suite.**canCreateProject()**  
 test_suite.**canAddBoardToProject()**  
-test_suite.**canGetListOfBoardNames()**  
+test_suite.**canGetListOfBoardNames()** 
+test_suite.**canGetProjectDocument()** 
 
 ### Board  
 
@@ -124,7 +132,6 @@ test_suite.**canAssignAttributeToAllCardsInList()**
 ### Card
 test_suite.**canCreateCard()**  
 test_suite.**canGetDocument()**  
-test_suite.**canGetCardUniqueID()**  
 test_suite.**canAssignCardAttributes()**  
 test_suite.**canAssignCardRelationship()**  
 

@@ -43,17 +43,16 @@ The structure on the CardCeption server is as follows:
     "description": "All the back-end work to be done for the CardCeption MVP."
     "lists": [
         {
-        "name:" "Backlog",
-        "items": []
+        "_id": "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+        "name:" "Backlog"
         },
         {
-        "name: "In Progress",
-        "items": []
+        "_id": "_id:" ObjectID("54c1478ec2341ddf145f62b7"),
+        "name: "In Progress"
         },
-        "name: "Done",
-        "items: []
+        "_id": "_id:" ObjectID("54c1328ec2341ddf145f62b7"),
+        "name: "Done"
     ],
 }
 ```
-
 

@@ -132,7 +132,8 @@ When a user registers for CardCeption, she either creates or joins an organizati
         {
           "is caused by": {}
         },
-        {"causes": {}
+        {
+          "causes": {}
         }
     ]
 }

@@ -11,9 +11,10 @@ import Card as c
 
 ```
 card.name = "Name"
-card.type = "Task"
+card.card_type = "Task"
 card.description = "This is the card description"
 card.estimate = "4"
+card.estimate_type = "Complexity Points"
 card.tags.append("OEM")
 card.watchers.append("Stephen")
 card.assignee = "Matt"

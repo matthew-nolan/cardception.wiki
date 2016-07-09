@@ -8,7 +8,7 @@ The structure on the CardCeption server is as follows:
     - Team (Collection)
     - Users (Collection)
     - Projects (Collection)
-    - Boards (Collection)
+    - Boards (Collection) (contains lists)
     - Items (Collection) (contains both cards and separators)
 
 ``` 
@@ -109,33 +109,33 @@ When a user registers for CardCeption, she either creates or joins an organizati
             "name": "CardCeption MVP",
         },
     "relationships": 
-    [
-        {
-          "blocks": 
-              {
-                "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
-                "name": "CardCeption MVP"
-              }
-        },
-        {
-          "is blocked by": {}
-        },
-        {
-          "relates to": {}
-        },
-        {
-          "is child of": {}
-        },
-        {
-          "is parent of": {}
-        },
-        {
-          "is caused by": {}
-        },
-        {
-          "causes": {}
-        }
-    ]
+        [
+            {
+              "blocks": 
+                  {
+                    "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+                    "name": "CardCeption MVP"
+                  }
+            },
+            {
+              "is blocked by": {}
+            },
+            {
+              "relates to": {}
+            },
+            {
+              "is child of": {}
+            },
+            {
+              "is parent of": {}
+            },
+            {
+              "is caused by": {}
+            },
+            {
+              "causes": {}
+            }
+        ]
 }
 
 

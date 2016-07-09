@@ -1,7 +1,10 @@
 CardCeption uses MongoDB. 
 
 ## Structure
-The structure on the CardCeption server is as follows: 
+
+When a user registers for CardCeption, she either creates or joins an organization. When an organization gets created, it gets its own database on the CardCeption server. That database contains collections for the teams, users, projects, boards, lists, and items of that organization.
+
+Therefore, the structure on the CardCeption server is as follows: 
 
 ```
 - Organization (db)
@@ -11,9 +14,7 @@ The structure on the CardCeption server is as follows:
     - Boards (Collection) (contains lists)
     - Items (Collection) (contains both cards and separators)
 
-``` 
-
-When a user registers for CardCeption, she either creates or joins an organization. When an organization gets created, it gets its own database on the CardCeption server. That database contains collections for the teams, users, projects, boards, lists, and items of that organization. 
+```  
 
 ## Data Structures
 ### Projects

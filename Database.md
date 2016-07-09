@@ -9,12 +9,17 @@ The structure on the CardCeption server is as follows:
     - Users (Collection)
     - Projects (Collection)
     - Boards (Collection)
+    - Items (Collection) (contains both cards and separators)
+
 ``` 
+
+When a user registers for CardCeption, she either creates or joins an organization. When an organization gets created, it gets its own database on the CardCeption server. That database contains collections for the teams, users, projects, boards, lists, and items of that organization. 
 
 ## Data Structures
 ### Projects
 ```
 {
+    "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
     "name": "CardCeption MVP",
     "prefix": "MVP"
     "start date": "2016-07-01"
@@ -22,12 +27,12 @@ The structure on the CardCeption server is as follows:
     "description: "The ease of Trello, the power of JIRA, the planning of Aha",
     "boards": [
         {
-            "name": "Back-End",
             "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+            "name": "Back-End"
         },
         {
-            "name": "Front-End",
             "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+            "name": "Front-End"
         }
     ]
 }
@@ -56,3 +61,81 @@ The structure on the CardCeption server is as follows:
 }
 ```
 
+### Items
+
+```
+{
+    "_id": ObjectID("54c1478ec2341ddf130f62b7"),
+    "object": "Card",
+    "name": "Integrate MongoDB to CardCeption",
+    "description": "Add database functionality to cardCeption back-end using MongoDB",
+    "status": "In Progress",
+    "id": "MVP-001",
+    "estimate": 5,
+    "estimate_type": "story points",
+    "card_type": "epic",
+    "tags": ["database", "MVP"],
+    "watchers": [
+        {
+            "_id: "ObjectID("54c1478ec2341ddf130f62b7")",
+            "first_name": "Matt",
+            "last_name": "Brightman"
+        },
+        {
+            "_id: "ObjectID("54c1478fd2341ddf130f62q7")",
+            "first_name": "Nathaniel",
+            "last_name": "Kitzke"
+        }
+    ],
+    "assignee":
+        {
+            "_id: "ObjectID("54c1478ec2341ddf130f62b7")",
+            "first_name": "Matt",
+            "last_name": "Brightman"
+        }
+    "list": 
+        {
+            "_id: "ObjectID("54c1478ec2341ddf145f62b7")",
+            "first_name": "In Progress"
+        },
+    "board":
+        {
+            "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+            "name": "Back-End",
+        },
+    "project":
+        {
+            "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+            "name": "CardCeption MVP",
+        },
+    "relationships": 
+    [
+        {
+          "blocks": 
+              {
+                "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+                "name": "CardCeption MVP"
+              }
+        },
+        {
+          "is blocked by": {}
+        },
+        {
+          "relates to": {}
+        },
+        {
+          "is child of": {}
+        },
+        {
+          "is parent of": {}
+        },
+        {
+          "is caused by": {}
+        },
+        {"causes": {}
+        }
+    ]
+}
+
+
+```

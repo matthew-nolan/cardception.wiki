@@ -63,7 +63,23 @@ Therefore, the structure on the CardCeption server is as follows:
 ### Teams 
 
 ```
-
+{
+    "name": "Awesome Possum",
+    "organization": 
+    [
+        "name": "CardCeption",
+        "_id:" ObjectID("54c1478ec2341ddf130f62b7")
+    ]
+    "members": 
+    [
+        {
+            "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+            "f_name": "Matt",
+            "l_name": "Brightman"
+        }
+    ],
+    "default_assignee": "Unassigned"
+}
 ```
 
 ### Users
@@ -72,8 +88,8 @@ Therefore, the structure on the CardCeption server is as follows:
 {
     "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
     "f_name": "Matt",
-    "l_name": "Brightman"
-    "email": "mattbrigtman09@gmail.com
+    "l_name": "Brightman",
+    "email": "mattbrigtman09@gmail.com",
     "organizations": [],
     "teams": [],
     "projects": [],

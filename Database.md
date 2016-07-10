@@ -8,7 +8,8 @@ Therefore, the structure on the CardCeption server is as follows:
 
 ```
 - Organization (db)
-    - Team (Collection)
+    - Organization (Collection)
+    - Teams (Collection)
     - Users (Collection)
     - Projects (Collection)
     - Boards (Collection) (contains lists)
@@ -16,6 +17,50 @@ Therefore, the structure on the CardCeption server is as follows:
 
 ```  
 ## Data Structures
+
+### Organization
+'''
+{
+    "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+    "name": "CardCeption",
+    "url" ""www.cardception.com,
+    "teams": [
+        {
+            "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+            "name": "Front-End Team"
+        },
+        {
+            "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+            "name": "Back-End Team"
+        }
+    ],
+    "users": [
+        {
+            "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+            "f_name": "Matt"
+            "l_name": "Brightman"
+        },
+        {
+            "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+            "f_name": "Nat"
+            "l_name": "Kitzke"
+        }
+    ],
+    "projects": [
+        {
+            "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+            "name": "App"
+        },
+        {
+            "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+            "name": "Marketing Site"
+        }
+    ]
+}
+'''
+### Teams 
+### Users
+
 ### Projects
 ```
 {

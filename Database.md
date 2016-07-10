@@ -37,13 +37,15 @@ Therefore, the structure on the CardCeption server is as follows:
     "users": [
         {
             "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
-            "f_name": "Matt"
-            "l_name": "Brightman"
+            "f_name": "Matt",
+            "l_name": "Brightman",
+            "admin:" False
         },
         {
             "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
-            "f_name": "Nat"
+            "f_name": "Nat",
             "l_name": "Kitzke"
+            "admin:" True
         }
     ],
     "projects": [
@@ -59,7 +61,26 @@ Therefore, the structure on the CardCeption server is as follows:
 }
 ```
 ### Teams 
+
+```
+
+```
+
 ### Users
+
+```
+{
+    "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+    "f_name": "Matt",
+    "l_name": "Brightman"
+    "email": "mattbrigtman09@gmail.com
+    "organizations": [],
+    "teams": [],
+    "projects": [],
+    "assigned_cards": [],
+    "watching_cards": []
+}
+```
 
 ### Projects
 ```

@@ -19,6 +19,7 @@ Therefore, the structure on the CardCeption server is as follows:
 ## Data Structures
 
 ### Organization
+An organization has a name, a url, (a) team(s), (a) user(s) , and (a) project(s). Users in the organization object 
 ```
 {
     "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
@@ -61,7 +62,7 @@ Therefore, the structure on the CardCeption server is as follows:
 }
 ```
 ### Teams 
-
+A team 
 ```
 {
     "name": "Awesome Possum",

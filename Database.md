@@ -19,7 +19,7 @@ Therefore, the structure on the CardCeption server is as follows:
 ## Data Structures
 
 ### Organization
-'''
+```
 {
     "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
     "name": "CardCeption",
@@ -57,7 +57,7 @@ Therefore, the structure on the CardCeption server is as follows:
         }
     ]
 }
-'''
+```
 ### Teams 
 ### Users
 

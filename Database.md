@@ -104,6 +104,13 @@ Therefore, the structure on the CardCeption server is as follows:
     "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
     "name": "CardCeption MVP",
     "prefix": "MVP"
+    "teams" : 
+    [
+        {
+            "_id:" ObjectID("54c1478ec2341ddf130f62b7"),
+            "name": "Back-End"
+        } 
+    ],
     "description: "The ease of Trello, the power of JIRA, the planning of Aha",
     "boards": [
         {

@@ -26,25 +26,3 @@ Missing from Asana's view are the __team(s)__ working on the project, __what is 
 Aha - a product management tool - is weaker than Asana at showing a snapshot of the health of projects, but it is stronger at visualizing projects (called "releases" in Aha) with respect to time:  
 
 ![](https://trello-attachments.s3.amazonaws.com/5783d9dc418346a0b35af220/1437x620/d4e3b8b7377cacd18cf79fc9cd7ee526/Screen_Shot_2016-07-11_at_1.38.47_PM.png)
-
-
-
-
-
-
-
-
-### Projects
-Projects are 3-6 month long chunks of work. 
-
-* What is the objective of the project?  
-* What are the current __priorities__?  
-
-At a glance, users must be able to understand:  
-* _how_ the project is going  
-* _what_ is being worked on
-
-
-### Boards
-### Lists
-### Cards

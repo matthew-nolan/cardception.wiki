@@ -29,7 +29,9 @@ Asana's dashboard does this well:
 
 At a glance, a CEO can see the __name__ of a project, the __avatar__ of the employee who owns the project, a __brief summary__ of the project, and __how__ the project is going with a created vs. completed chart. The project owners can also select _which_ projects are shown to their CEO, and can sort projects in whatever way they want. 
 
-Missing from Asana's view are the __team(s)__ working on the project, __what is being worked on__, and __what remains to be worked on__. The project due date is shown, but Asana does not give the user the ability to show __multiple milestones__ or __milestones other than the project due date__ on the dashboard. Also, there are no ways to visualize projects in a __roadmap__ form (so that the CEO can see what's next) or to visualize projects that are __on hold__ (so that the CEO can see what her teams are not working on. 
+Missing from Asana's view are the __team(s)__ working on the project, __what is being worked on__, and __what remains to be worked on__. The project due date is shown, but Asana does not give the user the ability to show __multiple milestones__ or __milestones other than the project due date__ on the dashboard. As an example, it would be nice to see name the next milestone ("internal release") and the projected burndown for the next sprint. Additionally, Asana judges progress by # of tasks remaining vs. # of tasks created, but it would be nice to give users the ability to judge progress by other estimates (e.g. story points).
+
+ Also, there are no ways to visualize projects in a __roadmap__ form (so that the CEO can see what's next) or to visualize projects that are __on hold__ (so that the CEO can see what her teams are not working on. 
 
 Aha - a product management tool - is weaker than Asana at showing a snapshot of the health of projects, but it is stronger at visualizing projects (called "releases" in Aha) with respect to time:  
 

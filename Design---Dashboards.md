@@ -1,13 +1,3 @@
-## Design Goals 
-* Creation, editing, and deletion feels lightweight
-* Never break the user's visual tie to the project
-* Enterprise software doesn't have to be boring
-* Great global and local views of work for all team members
-* Everything can be edited in place, like in Trello
-* Teams should be able to send work to other teams as a means of communication. However, team A's sending of a task to team B does not obligate team B to complete the task. It should enter a separate area (inbox?) where the team can triage and accept or reject and prioritize the task. 
-* Ideas are things that _could_ be done. Tasks are things that _will_ be done. Therefore, ideas != tasks, and idea management != task management. 
-
-### Dashboards
 The dashboard provides a simple but powerful snapshot of an organization's projects to an organization's __CEO__. A dashboard shows the _right_ amount of information if an organization's CEO can review up to 10 projects comfortably in a 30 minute meeting with her project / product managers.
 
 

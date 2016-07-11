@@ -5,7 +5,7 @@
     * [Boards]
     * [Cards]
     * [Separators]
-    * Objects
+* Objects
     * [Organizations](https://github.com/matthew-nolan/cardception/wiki/Organization)
     * [Projects](https://github.com/matthew-nolan/cardception/wiki/Project)
     * [Boards](https://github.com/matthew-nolan/cardception/wiki/Board)

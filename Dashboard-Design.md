@@ -1,4 +1,6 @@
-The dashboard provides a simple but powerful snapshot of an organization's projects to an organization's __CEO__. A dashboard shows the _right_ amount of information if an organization's CEO can review up to 10 projects comfortably in a 30 minute meeting with her project / product managers.
+### Dashboards provide a 3-minute, 30,000 foot snapshot of project health for the CEO
+
+The dashboard provides a simple but powerful snapshot of an organization's projects to an organization's __CEO__. A dashboard shows the _right amount_ of information if an organization's CEO can review up to 10 projects comfortably in a 30 minute meeting with her project / product managers.
 
 
 For each active project, the dashboard must answer:  
@@ -17,11 +19,11 @@ Asana's dashboard does this well:
 
 ![](https://trello-attachments.s3.amazonaws.com/5783ceb51415aa93ed33c551/874x512/5d93641a0665c68e6ac60c2e0aa74404/_.png)
 
-At a glance, a CEO can see the __name__ of a project, the __avatar__ of the employee who owns the project, a __brief summary__ of the project, and __how__ the project is going with a created vs. completed chart. The project owners can also select _which_ projects are shown to their CEO, and can sort projects in whatever way they want. 
+At a glance, a CEO can see the __name__ of a project, the __avatar__ of the employee who owns the project, a __brief summary__ of the project, and __how__ the project is going with a created vs. completed chart. The project owners can also select _which_ projects are shown to their CEO, and can sort projects in whatever order they want. 
 
-Missing from Asana's view are the __team(s)__ working on the project, __what is being worked on__, and __what remains to be worked on__. The project due date is shown, but Asana does not give the user the ability to show __multiple milestones__ or __milestones other than the project due date__ on the dashboard. As an example, it would be nice to see name the next milestone ("internal release") and the projected burndown for the next sprint. Additionally, Asana judges progress by # of tasks remaining vs. # of tasks created, but it would be nice to give users the ability to judge progress by other estimates (e.g. story points).
+Missing from Asana's view are the __team(s)__ working on the project, __what is being worked on__, and __what remains to be worked on__. The project due date is shown, but Asana does not give the user the ability to show __multiple milestones__ or __milestones other than the project due date__ on the dashboard. As an example, it would be nice to see name the next milestone ("internal release") and the projected burndown for the next sprint. Additionally, Asana judges progress by # of tasks remaining vs. # of tasks created, but it would be nice to give users the ability to judge progress by other estimates (e.g. story points). Asana is also missing trendlines that project how much work will get done at the team's average pace. 
 
- Also, there are no ways to visualize projects in a __roadmap__ form (so that the CEO can see what's next) or to visualize projects that are __on hold__ (so that the CEO can see what her teams are not working on. 
+Also, there are no ways to visualize projects in a __roadmap__ form (e.g. global time) or to visualize projects that are __on hold__ (so that the CEO can see what her teams are not working on). Projects do not exist in isolation. They exist on the organizatin's timescale and utilize the same resources.  
 
 Aha - a product management tool - is weaker than Asana at showing a snapshot of the health of projects, but it is stronger at visualizing projects (called "releases" in Aha) with respect to time:  
 

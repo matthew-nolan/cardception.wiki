@@ -1,4 +1,3 @@
-* [Overview](https://github.com/matthew-nolan/cardception/wiki/Overview)
 * Design
     * [Dashboard](https://github.com/matthew-nolan/cardception/wiki/Dashboard-Design)
     * [Projects]

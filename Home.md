@@ -23,5 +23,6 @@ so that the source of truth is clear.
 ### Design goals are:
 
 * Feels quick and lightweight to create, edit, and delete objects;
-* Everything can be edited in place, so the user's visual system is never far from what's important to them.
+* Everything can be edited in place, so the user's visual system is never far from what's important to them;
+* Unique personas in an organization require unique optics for their work, but work must be able to be viewed optimally from both global and local perspectives. 
 * Enterprise software doesn't have to be boring. 

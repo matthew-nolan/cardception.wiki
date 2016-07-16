@@ -18,7 +18,9 @@ so that the source of truth is clear.
 * Organizations need a _single source of truth_ that connects their objectives with what their people are doing.   
 * _Idea management and task management are different._ It is a product / project owners's job to capture all the stuff that could be done (ideas). Teams of individual contributors need visibility of the stuff that will be done (tasks). 
 
+### Goals are: 
 
+* Launch by October 1, 2016. 
 
 ### Design goals are:
 
